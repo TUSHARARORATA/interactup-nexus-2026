@@ -1,0 +1,8 @@
+# Keep secrets and local build output out of the container image.
+node_modules
+.next
+.env
+.env.*
+*.pem
+*.log
+tsconfig.tsbuildinfo

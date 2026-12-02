@@ -12,7 +12,7 @@ from docx.shared import Pt
 
 OUT = Path(__file__).with_name("InteractUp-Round1-Submission.docx")
 
-LIVE_URL = "https://interactup-nexus-2026.netlify.app"
+LIVE_URL = "https://interactup-nexus-798745001295.asia-south1.run.app"
 REPO_URL = "https://github.com/TUSHARARORATA/interactup-nexus-2026"
 
 doc = Document()
@@ -29,7 +29,7 @@ doc.add_paragraph(
 sections = [
     ("1. Live website link",
      [LIVE_URL,
-      "Hosted on Netlify. Speech practice uses the browser's microphone and speech recognition, so Chrome or Safari is best."]),
+      "Hosted on Google Cloud Run (Mumbai region). Speech practice uses the browser's microphone and speech recognition, so Chrome or Safari is best."]),
     ("2. Source code repository link",
      [REPO_URL,
       "Public GitHub repository. The web app is in the web/ folder. Run it with npm install, then npm run dev."]),
@@ -50,12 +50,12 @@ sections = [
       "(4) words per minute and filler-word count; "
       "(5) written coaching feedback from Gemini, with simple tips when Gemini is not available; "
       "(6) input checks on the server, so bad requests get a clear error.",
-      "Development approach: The app is built with Next.js (React and TypeScript). The scoring, topic and feedback logic were written test-first with Vitest (25 automated tests). The server has two routes: /api/topic and /api/feedback. The site is deployed from the same repository to Netlify.",
+      "Development approach: The app is built with Next.js (React and TypeScript). The scoring, topic and feedback logic were written test-first with Vitest (25 automated tests). The server has two routes: /api/topic and /api/feedback. The site runs in a container on Google Cloud Run, deployed from the same repository.",
       ]),
     ("6. Development and AI tools disclosure",
      [
       "Development tools: Cursor IDE, Node.js, npm, Git, GitHub, Netlify CLI, Vitest, ESLint, TypeScript. Python with python-docx was used only to build this Word document.",
-      "Hosting and services: Netlify (website hosting), GitHub (source code), Google Drive (video and files).",
+      "Hosting and services: Google Cloud Run (website hosting), Google Secret Manager (keeps the Gemini API key), Google Cloud Build (builds the container), GitHub (source code), Google Drive (video and files).",
       "AI tools used in the product: Google Gemini API. It creates the impromptu topic and written speech feedback. The app falls back to built-in content if the API is unavailable.",
       "AI tools used in development: Cursor AI coding assistant, used to plan, write and test the code. The developer reviewed and ran every change.",
       ]),

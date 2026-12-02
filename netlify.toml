@@ -1,4 +1,0 @@
-# Tells Netlify where the website code is (the web/ folder) and how to build it.
-[build]
-  base = "web"
-  command = "npm run build"
