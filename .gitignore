@@ -1,0 +1,17 @@
+# Python virtual environment (rebuild with pip, never commit)
+.venv/
+
+# Secrets: never commit API keys
+.env
+.env.*
+*.pem
+*secret*
+
+# Python cache and macOS files
+__pycache__/
+*.pyc
+.DS_Store
+
+# Node / Next.js (used from 4 Dec)
+node_modules/
+.next/
