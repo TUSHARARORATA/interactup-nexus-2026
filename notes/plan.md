@@ -28,7 +28,7 @@ Our target: submit by 10 Dec.
 |---|---|---|
 | 2 Dec | Folder, plan, organiser question, submission template | Done by agent |
 | 2 Dec | Ask the organisers on the Unstop page (question box) | You |
-| 3 Dec | Build with Gemini idea submission (separate event, due 11:59 PM IST) | You |
+| 3 Dec | Build with Gemini idea submission (separate event, due 11:59 PM IST). DONE, confirmed by you on 2 Dec. | You |
 | 4 Dec | Scaffold Next.js app. Speaker challenge slice 1: timer, mic recording, transcript. Pure functions for filler-word count and words per minute are written test-first. | Agent + you review |
 | 5 Dec | Gemini endpoints: topic generation and feedback. Tests use a fake Gemini client. | Agent |
 | 6 Dec | Innodata / Kiln submission due 11:55 PM IST (separate event). Do not let InteractUp work block it. | You |
