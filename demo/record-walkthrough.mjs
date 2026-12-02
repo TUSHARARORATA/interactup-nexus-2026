@@ -64,7 +64,7 @@ await page.goto(siteUrl, { waitUntil: "networkidle" });
 await page.waitForTimeout(3500);
 
 // 2. Start the challenge
-await page.getByRole("link", { name: /start the 30-second challenge/i }).click();
+await page.getByRole("link", { name: /try the 30-second speaker booth/i }).click();
 await page.waitForURL("**/challenge");
 await page.getByRole("button", { name: /start challenge/i }).click();
 
