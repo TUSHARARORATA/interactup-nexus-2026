@@ -1,0 +1,20 @@
+{
+ "intro1": "Introducing [InteractUp](/ˌɪntɚɹˈækt ˈʌp/) [Nexus](/nˈɛksəs/). A reimagined front door for [InteractUp](/ˌɪntɚɹˈækt ˈʌp/), the free student community for public speaking.",
+ "intro2": "Practise out loud, track your progress, and find your circle, all in one place.",
+ "about1": "[InteractUp](/ˌɪntɚɹˈækt ˈʌp/) has over five thousand members, more than fourteen free initiatives, and has helped over three hundred students beat stage anxiety.",
+ "about2": "It is built on three pillars. A supportive peer network. Fearless impromptu speaking. And wellness, with real friendships.",
+ "about3": "Our idea: a front door that gets you speaking in under a minute.",
+ "sol1": "[Nexus](/nˈɛksəs/) turns the homepage into a practice room. Get a topic. Speak for thirty seconds. See your scorecard. Climb the ladder.",
+ "home1": "The homepage shows the three pillars, the Speaker Booth, and the streak ladder, in the community's dark, high contrast style.",
+ "home2": "It works on phones too, with large buttons, clear labels, and visible focus outlines.",
+ "booth0": "Now the Speaker Booth. For this demo, a sample topic and a sample speech are played in, so every step is easy to see.",
+ "booth1": "A topic appears, and the thirty second timer starts.",
+ "booth2": "While you speak, a live waveform shows your voice, and your words per minute and filler words update in real time.",
+ "booth3": "When time is up, you get your pace, your filler words, and a confidence label.",
+ "booth4": "Then Gemini writes short coaching feedback, in plain words.",
+ "streak1": "A good speech is a win. This demo profile already had two wins, so the third moves it up to Rising. And a loss never resets your rank.",
+ "arch1": "Under the hood, it is a Next dot J S app. Your server calls Gemini, so the A P I key never reaches the browser.",
+ "arch2": "If Gemini is busy, built in topics and tips keep the booth working. Forty one automated tests cover the scoring, topics, feedback, and streaks.",
+ "arch3": "It runs on Google Cloud Run, with the key kept in Secret Manager.",
+ "out1": "[InteractUp](/ˌɪntɚɹˈækt ˈʌp/) [Nexus](/nˈɛksəs/). Start speaking. Start to be great."
+}

@@ -15,7 +15,7 @@ OUT = Path(__file__).with_name("InteractUp-Round1-Submission.docx")
 
 LIVE_URL = "https://interactup-nexus-798745001295.asia-south1.run.app"
 REPO_URL = "https://github.com/TUSHARARORATA/interactup-nexus-2026"
-VIDEO_URL = "https://github.com/TUSHARARORATA/interactup-nexus-2026/releases/download/walkthrough-v2/walkthrough.mp4"
+VIDEO_URL = "https://github.com/TUSHARARORATA/interactup-nexus-2026/releases/download/walkthrough-v3/walkthrough.mp4"
 
 doc = Document()
 style = doc.styles["Normal"]
@@ -40,7 +40,7 @@ sections = [
       "The folder holds the walkthrough video and supporting files."]),
     ("4. Walkthrough video link",
      [VIDEO_URL,
-      "About 50 seconds, recorded from the live site: the reimagined homepage, the 30-second Speaker Booth, the topic, the live timer, the score and the Gemini feedback. The speech in the recording is simulated, because the recording browser has no microphone."]),
+      "About 2 minutes, with a voice-over and background music: about the InteractUp community, the idea, the reimagined homepage on laptop and phone, the 30-second Speaker Booth (topic, live timer and waveform, scorecard, Gemini coach feedback, streak ladder), and how it is built. It is recorded from the live site. The video says clearly that the topic and the speech are samples played in, and that the streak started at two wins, because the recording browser has no microphone. The voice is generated with the open Kokoro text-to-speech model and the music is synthesised by code."]),
     ("5. Project explanation",
      [
       "Concept: InteractUp Nexus is a reimagined front door for InteractUp, a free student community for public speaking and confidence. The brief asks for a reimagined version of interactup.in, so the homepage follows InteractUp's real pillars: a supportive peer network, fearless impromptu speaking, and wellness with real friendships. Its centrepiece is the 30-second Speaker Booth, where a visitor gets a spontaneous topic, speaks for 30 seconds, and gets a scorecard.",
@@ -60,7 +60,7 @@ sections = [
       ]),
     ("6. Development and AI tools disclosure",
      [
-      "Development tools: Cursor IDE, Node.js, npm, Git, GitHub, TypeScript, Vitest, ESLint, Docker (container file), Google Cloud CLI (gcloud), Playwright (for the recording), ffmpeg (for converting the video), and Python with python-docx (for this document only).",
+      "Development tools: Cursor IDE, Node.js, npm, Git, GitHub, TypeScript, Vitest, ESLint, Docker (container file), Google Cloud CLI (gcloud), Playwright (for the recording), Pillow and ffmpeg (to render the video), Kokoro text-to-speech (the voice-over), and Python with python-docx (for this document only).",
       "Hosting and services: Google Cloud Run (website hosting), Google Cloud Build (builds the container), Google Secret Manager (stores the Gemini API key), GitHub (source code and video release), and Google Drive (video and files).",
       "AI tools used in the product: Google Gemini API. It writes the impromptu topic and the written speech feedback. The site falls back to built-in content when Gemini is unavailable.",
       "AI tools used in development: Cursor AI coding assistant, used to plan, write and test the code. The developer reviewed and ran every change.",
