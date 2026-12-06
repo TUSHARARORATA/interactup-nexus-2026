@@ -3,7 +3,7 @@
 A reimagined version of the InteractUp website for the **InteractUp Nexus National Hackathon** (Round 1: Website Reimagination Challenge).
 
 - **Live site:** https://interactup-nexus-798745001295.asia-south1.run.app
-- **Walkthrough video (about 2 minutes, with voice-over):** https://github.com/TUSHARARORATA/interactup-nexus-2026/releases/download/walkthrough-v3/walkthrough.mp4
+- **Demo video (YouTube, about 1.5 minutes):** https://youtu.be/8-JNV1sNrNM
 - **Official InteractUp site (the one we are reimagining):** https://www.interactup.in
 
 ## What it does
@@ -78,6 +78,5 @@ gcloud run deploy interactup-nexus --source . --region asia-south1 --allow-unaut
 ## Repository layout
 
 - `web/`: the website (Next.js app, tests, Dockerfile)
-- `demo/`: the scripts used to make the walkthrough video (`capture.py` records the live site, `tts.py` makes the voice-over, `build.py` renders the video)
 - `submission/`: the script that builds the Round 1 Word document
 - `notes/`: planning notes and the organiser question

@@ -19,8 +19,8 @@ node_modules/
 # Local Netlify folder
 .netlify
 
-# Demo recording tools and large videos (not source code)
-demo/node_modules/
-demo/take*/
-demo/out*/
-demo/work/
+# Kept private: video tools and local hackathon files
+demo/
+youtube/
+.agents/
+.cursor/
