@@ -3,7 +3,7 @@
 A reimagined version of the InteractUp website for the **InteractUp Nexus National Hackathon** (Round 1: Website Reimagination Challenge).
 
 - **Live site:** https://interactup-nexus-798745001295.asia-south1.run.app
-- **Demo video (YouTube, about 1.5 minutes):** https://youtu.be/8-JNV1sNrNM
+- **Demo video (YouTube, about 2 minutes):** https://youtu.be/8-JNV1sNrNM
 - **Official InteractUp site (the one we are reimagining):** https://www.interactup.in
 
 ## What it does
